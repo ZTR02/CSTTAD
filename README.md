@@ -1,6 +1,6 @@
 # CSTTAD
 
-Official repository for **CSTTAD: A Benchmark for Event-Level Spatiotemporal Traffic Accident Detection in Surveillance Videos**.
+Official repository for **CSTTAD: A Surveillance-based benchmark for Spatiotemporal traffic accident detection under complex traffic environment**.
 
 ## Overview
 
